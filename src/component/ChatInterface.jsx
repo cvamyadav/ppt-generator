@@ -184,7 +184,7 @@ const ChatInterface = ({ onPPTGenerate, onHistoryAdd, isLoading, setIsLoading })
                   className={`message ${message.isUser ? 'user-message' : 'ai-message'}`}
                 >
                   <div className="message-avatar">
-                    {message.isUser ? '👤' : '🤖'}
+                    {message.isUser ? 'YOU' : 'AI'}
                   </div>
                   <div className="message-content">
                     <div className="message-text">{message.text}</div>
